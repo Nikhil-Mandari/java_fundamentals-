@@ -1,5 +1,7 @@
-import java.sql.SQLOutput;
+package com.java.fundamentals;
+
 import java.util.Scanner;
+
 public class PrimitiveDataTypes {
     static void main(String[] args)
     {
@@ -37,6 +39,5 @@ public class PrimitiveDataTypes {
 
 
     }
-
 
 }

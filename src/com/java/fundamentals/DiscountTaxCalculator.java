@@ -1,3 +1,4 @@
+package com.java.fundamentals;
 import java.util.Scanner;
 public class DiscountTaxCalculator {
     static void main(String[] args) {
